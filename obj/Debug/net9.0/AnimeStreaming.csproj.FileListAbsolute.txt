@@ -1,0 +1,15 @@
+C:\Users\rdipt\OneDrive - American International University-Bangladesh\C#OOP\AnimeStreaming\bin\Debug\net9.0\AnimeStreaming.exe
+C:\Users\rdipt\OneDrive - American International University-Bangladesh\C#OOP\AnimeStreaming\bin\Debug\net9.0\AnimeStreaming.deps.json
+C:\Users\rdipt\OneDrive - American International University-Bangladesh\C#OOP\AnimeStreaming\bin\Debug\net9.0\AnimeStreaming.runtimeconfig.json
+C:\Users\rdipt\OneDrive - American International University-Bangladesh\C#OOP\AnimeStreaming\bin\Debug\net9.0\AnimeStreaming.dll
+C:\Users\rdipt\OneDrive - American International University-Bangladesh\C#OOP\AnimeStreaming\bin\Debug\net9.0\AnimeStreaming.pdb
+C:\Users\rdipt\OneDrive - American International University-Bangladesh\C#OOP\AnimeStreaming\obj\Debug\net9.0\AnimeStreaming.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rdipt\OneDrive - American International University-Bangladesh\C#OOP\AnimeStreaming\obj\Debug\net9.0\AnimeStreaming.AssemblyInfoInputs.cache
+C:\Users\rdipt\OneDrive - American International University-Bangladesh\C#OOP\AnimeStreaming\obj\Debug\net9.0\AnimeStreaming.AssemblyInfo.cs
+C:\Users\rdipt\OneDrive - American International University-Bangladesh\C#OOP\AnimeStreaming\obj\Debug\net9.0\AnimeStreaming.csproj.CoreCompileInputs.cache
+C:\Users\rdipt\OneDrive - American International University-Bangladesh\C#OOP\AnimeStreaming\obj\Debug\net9.0\AnimeStreaming.sourcelink.json
+C:\Users\rdipt\OneDrive - American International University-Bangladesh\C#OOP\AnimeStreaming\obj\Debug\net9.0\AnimeStreaming.dll
+C:\Users\rdipt\OneDrive - American International University-Bangladesh\C#OOP\AnimeStreaming\obj\Debug\net9.0\refint\AnimeStreaming.dll
+C:\Users\rdipt\OneDrive - American International University-Bangladesh\C#OOP\AnimeStreaming\obj\Debug\net9.0\AnimeStreaming.pdb
+C:\Users\rdipt\OneDrive - American International University-Bangladesh\C#OOP\AnimeStreaming\obj\Debug\net9.0\AnimeStreaming.genruntimeconfig.cache
+C:\Users\rdipt\OneDrive - American International University-Bangladesh\C#OOP\AnimeStreaming\obj\Debug\net9.0\ref\AnimeStreaming.dll
